@@ -16,6 +16,19 @@ DOMAIN-SUFFIX,apis.google.com
 DOMAIN-KEYWORD,colab
 DOMAIN-KEYWORD,developerprofiles
 DOMAIN-KEYWORD,generativelanguage
+# Google Antigravity
+DOMAIN-SUFFIX,antigravity.google,Google
+DOMAIN,antigravity-unleash.goog,Google
+DOMAIN,daily-cloudcode-pa.googleapis.com,Google
+DOMAIN,cloudcode-pa.googleapis.com,Google
+DOMAIN,aicode.googleapis.com,Google
+DOMAIN,businessaicode.googleapis.com,Google
+DOMAIN,oauth2.googleapis.com,Google
+DOMAIN,accounts.google.com,Google
+DOMAIN,generativelanguage.googleapis.com,Google
+DOMAIN,aiplatform.googleapis.com,Google
+DOMAIN-SUFFIX,gstatic.com,Google
+DOMAIN-SUFFIX,googleusercontent.com,Google
 # > other
 DOMAIN,alkalimakersuite-pa.clients6.google.com
 DOMAIN,makersuite.google.com
